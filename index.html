@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Custom From You — одяг, який відображає твій стиль.">
+  <title>Custom From You — Wear Your Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <a href="#home" class="logo" aria-label="Custom From You — на головну">CUSTOM<span>FROM YOU.</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mainNavigation"><span></span><span></span><span></span></button>
+    <nav class="navigation" id="mainNavigation" aria-label="Головна навігація">
+      <a href="#home">Головна</a><a href="#catalog">Каталог</a><a href="#bonuses">Бонуси</a><a href="#about">Про нас</a><a href="#contact">Контакти</a>
+    </nav>
+    <button class="cart-button" id="openCart" type="button" aria-label="Відкрити кошик, товарів: 0">Кошик <span id="cartCount" aria-live="polite">0</span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR STYLE. YOUR RULES.</p>
+        <h1>WEAR YOUR<br><span>IDENTITY.</span></h1>
+        <p class="hero-description">Не будь як усі. Створюй власний стиль разом із Custom From You.</p>
+        <a href="#catalog" class="main-button">ПЕРЕГЛЯНУТИ КАТАЛОГ <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Колекція одягу в стилі streetwear"><div class="hero-label">LIMITED<br>COLLECTION 2026</div></div>
+      <div class="hero-bottom">CUSTOM FROM YOU — EST. 2025</div>
+    </section>
+
+    <section class="advantages section reveal" aria-label="Наші переваги">
+      <article><span>01</span><h3>Унікальність</h3><p>Твій стиль — твої правила.</p></article>
+      <article><span>02</span><h3>Індивідуальність</h3><p>Дизайн, який створюєш ти.</p></article>
+      <article><span>03</span><h3>Якість</h3><p>Комфорт у кожній деталі.</p></article>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading reveal"><div><p class="eyebrow">FIND YOUR STYLE</p><h2>НАШ <span>КАТАЛОГ</span></h2></div><p>Обирай те, що відображає тебе.</p></div>
+      <div class="filters reveal" role="group" aria-label="Фільтр товарів">
+        <button class="filter active" type="button" data-category="all" aria-pressed="true">Усі товари</button>
+        <button class="filter" type="button" data-category="tshirt" aria-pressed="false">Футболки</button>
+        <button class="filter" type="button" data-category="hoodie" aria-pressed="false">Худі</button>
+        <button class="filter" type="button" data-category="accessory" aria-pressed="false">Аксесуари</button>
+      </div>
+      <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="custom-section section reveal" id="about">
+      <div class="custom-image" role="img" aria-label="Streetwear стиль"></div>
+      <div class="custom-content"><p class="eyebrow">MADE FOR YOU</p><h2>НЕ ПРОСТО<br>ОДЯГ.<br><span>ТВОЯ ІСТОРІЯ.</span></h2><p>Custom From You — це простір для тих, хто не боїться бути собою. Обирай одяг, створюй власний дизайн і виділяйся.</p><a href="#catalog" class="main-button">ЗНАЙТИ СВІЙ СТИЛЬ <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="bonus-section section reveal" id="bonuses">
+      <div class="bonus-heading"><p class="eyebrow">CUSTOM FROM YOU REWARDS</p><h2>BONUS <span>CLUB.</span></h2><p>Купуй, накопичуй бонуси та відкривай нові можливості.</p></div>
+      <div class="bonus-dashboard">
+        <article class="bonus-card"><p>ТВОЇ БОНУСИ</p><h3><span id="bonusPoints">0</span> <small>PTS</small></h3><p class="bonus-note">Накопичуй бали за покупки</p></article>
+        <article class="bonus-card"><p>ТВІЙ РІВЕНЬ</p><h3 id="bonusLevel">START</h3><p class="bonus-note" id="bonusDiscount">Знижка 3%</p></article>
+      </div>
+      <div class="bonus-progress"><div class="progress-heading"><h3>НАСТУПНИЙ РІВЕНЬ</h3><span id="progressText">0 / 500 PTS</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><p id="progressMessage">Зроби першу покупку, щоб почати!</p></div>
+      <div class="achievements"><h3>ТВОЇ ДОСЯГНЕННЯ</h3><div class="achievement-grid">
+        <article class="achievement locked" id="achievementFirst"><span>★</span><h4>FIRST ORDER</h4><p>Зроби першу покупку</p><small>+50 бонусів</small></article>
+        <article class="achievement locked" id="achievementActive"><span>⚡</span><h4>ACTIVE USER</h4><p>Зроби 3 покупки</p><small>+100 бонусів</small></article>
+        <article class="achievement locked" id="achievementVip"><span>♛</span><h4>VIP MEMBER</h4><p>Набери 1500 балів</p><small>Особливий статус</small></article>
+      </div></div>
+    </section>
+
+    <section class="contact section reveal" id="contact"><p class="eyebrow">STAY DIFFERENT</p><h2>ТВІЙ СТИЛЬ.<br><span>ТВОЇ ПРАВИЛА.</span></h2><p>Є запитання щодо замовлення? Напиши нам на <a href="mailto:hello@customfromyou.example">hello@customfromyou.example</a></p></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a href="#home" class="logo">CUSTOM<span>FROM YOU.</span></a><p>Одяг, який відображає тебе. Wear Your Identity.</p></div>
+      <div class="footer-column"><h3>МАГАЗИН</h3><a href="#catalog">Усі товари</a><a href="#catalog" data-footer-filter="tshirt">Футболки</a><a href="#catalog" data-footer-filter="hoodie">Худі</a><a href="#catalog" data-footer-filter="accessory">Аксесуари</a></div>
+      <div class="footer-column"><h3>ІНФОРМАЦІЯ</h3><a href="#about">Про магазин</a><a href="#bonuses">Бонусна програма</a><a href="#contact">Доставка й оплата</a><a href="#contact">Повернення</a></div>
+      <div class="footer-column"><h3>КОНТАКТИ</h3><a href="mailto:hello@customfromyou.example">hello@customfromyou.example</a><a href="tel:+380000000000">+38 (000) 000-00-00</a><span>Пн–Пт: 10:00–18:00</span></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Custom From You. Навчальний проєкт.</p><a href="#home">На початок ↑</a><span>Умови використання · Політика конфіденційності</span></div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" tabindex="-1">
+    <div class="cart-heading"><h2 id="cartTitle">ТВІЙ КОШИК</h2><button id="closeCart" class="close-button" type="button" aria-label="Закрити кошик">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Твій кошик поки порожній.</p></div>
+    <div class="cart-total"><span>Разом:</span><strong id="cartTotal">0 ₴</strong></div>
+    <button class="checkout-button" id="checkoutButton" type="button">ОФОРМИТИ ЗАМОВЛЕННЯ</button>
+    <p class="demo-note">Навчальний магазин: оформлення замовлення демонстраційне.</p>
+  </aside>
+
+  <div class="checkout-overlay" id="checkoutOverlay" hidden>
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-describedby="checkoutDescription">
+      <div class="cart-heading"><div><p class="eyebrow">ОСТАННІЙ КРОК</p><h2 id="checkoutTitle">ОФОРМЛЕННЯ</h2></div><button class="close-button" id="closeCheckout" type="button" aria-label="Закрити форму">✕</button></div>
+      <p id="checkoutDescription" class="form-intro">Заповни контактні дані та адресу доставки.</p>
+      <form id="checkoutForm" novalidate>
+        <div class="form-grid">
+          <label class="form-field full-width">ПІБ отримувача<input name="fullName" autocomplete="name" required minlength="5" placeholder="Наприклад, Іван Петренко"><small class="field-error"></small></label>
+          <label class="form-field">Номер телефону<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+380 00 000 00 00"><small class="field-error"></small></label>
+          <label class="form-field">Електронна пошта<input name="email" type="email" inputmode="email" autocomplete="email" required placeholder="name@gmail.com"><small class="field-error"></small></label>
+          <label class="form-field full-width">Місто доставки<input name="city" autocomplete="address-level2" required placeholder="Наприклад, Київ"><small class="field-error"></small></label>
+          <label class="form-field">Служба доставки<select name="delivery" required><option value="nova">Нова пошта</option><option value="ukr">Укрпошта</option></select><small class="field-error"></small></label>
+          <label class="form-field">Номер відділення / поштомата<input name="branch" required placeholder="Наприклад, № 12"><small class="field-error"></small></label>
+          <label class="form-field full-width">Спосіб оплати<select name="payment"><option value="cod">Післяплата при отриманні</option><option value="online">Онлайн (демо-режим)</option></select></label>
+        </div>
+        <label class="consent-field"><input type="checkbox" name="consent" required><span>Підтверджую правильність даних для доставки.</span></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <div class="checkout-summary"><span>До сплати з урахуванням бонусної знижки</span><strong id="checkoutTotal">0 ₴</strong></div>
+        <button class="checkout-button" id="submitOrder" type="submit">ПІДТВЕРДИТИ ЗАМОВЛЕННЯ</button>
+        <p class="demo-note">Дані не надсилаються на сервер і зберігаються лише в межах демонстрації.</p>
+      </form>
+      <div class="order-success" id="orderSuccess" hidden role="status"><div class="success-mark">✓</div><h3>ЗАМОВЛЕННЯ ОФОРМЛЕНО</h3><p id="successMessage"></p><button class="main-button" id="finishOrder" type="button">ПОВЕРНУТИСЯ ДО МАГАЗИНУ</button></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
